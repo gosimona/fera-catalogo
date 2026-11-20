@@ -296,6 +296,15 @@ const PERFUMES = [
   P("F-156", "Horizonte", "Y – Yves Saint Laurent", "Hombre", "Diseñador", "Aromática Fougère", "diario eventos",
     "Manzana, jengibre, bergamota | Salvia, bayas de enebro, geranio | Amberwood, haba tonka, cedro, vetiver, incienso",
     "Fresco 100, Aromático 80, Frutal 60, Amaderado 55, Ámbar 45"),
+  P("F-157", "Único", "The One for Men – Dolce & Gabbana", "Hombre", "Diseñador", "Ámbar Especiada", "seduccion eventos",
+    "Toronja, cilantro, albahaca | Cardamomo, jengibre, flor de azahar | Tabaco, ámbar, cedro",
+    "Especiado 100, Tabaco 80, Ámbar 70, Cítrico 50, Amaderado 45"),
+  P("F-158", "Rey Coronado", "Bharara King – Bharara", "Hombre", "Diseñador", "Ámbar Frutal", "diario seduccion",
+    "Naranja, bergamota, limón | Frutas, especias suaves | Vainilla, ámbar, almizcle",
+    "Cítrico 100, Frutal 80, Dulce 65, Ámbar 55, Almizclado 45"),
+  P("F-159", "Brujo", "Halloween Man – Jesús del Pozo", "Hombre", "Diseñador", "Aromática Especiada", "seduccion eventos",
+    "Limón, pimienta negra | Lavanda, violeta, nuez moscada | Cuero, mirra, cedro",
+    "Aromático 100, Especiado 80, Lavanda 60, Amaderado 50, Cuero 40"),
 
   // ===== ESTANTE 2 · MUJER (Diseñador) · Nivel 1 =====
   P("F-210", "Champaña Rosa", "212 VIP Rosé – Carolina Herrera", "Mujer", "Diseñador", "Floral Frutal", "eventos",
@@ -438,6 +447,9 @@ const PERFUMES = [
   P("F-253", "Señorita Rosa", "Miss Dior – Dior", "Mujer", "Diseñador", "Chipre Floral", "diario eventos",
     "Lirio de los valles, peonía, iris | Rosa centifolia, rosa de Damasco | Vainilla, almizcle, haba tonka",
     "Rosa 100, Floral 85, Atalcado 55, Vainilla 45, Almizclado 40"),
+  P("F-254", "Alegría", "Happy – Clinique", "Mujer", "Diseñador", "Cítrica Floral", "diario",
+    "Naranja sanguina, bergamota, toronja | Flor de mandarina, lirio, orquídea | Almizcle, ámbar, maderas",
+    "Cítrico 100, Fresco 75, Floral 60, Frutal 50, Almizclado 35"),
 
   // ===== ESTANTE 3 · ÁRABES HOMBRE · Nivel 1 =====
   P("F-310", "Medianoche", "9PM Night Out – Afnan", "Hombre", "Árabe", "Ámbar Amaderada", "seduccion eventos",
@@ -571,6 +583,9 @@ const PERFUMES = [
   P("F-352", "Cereza Prohibida", "Mayar Cherry Intense – Lattafa", "Mujer", "Árabe", "Frutal Gourmand", "seduccion diario",
     "Fresa, bergamota | Mermelada de cereza, cacao | Vainilla, pachulí, ámbar",
     "Frutal 100, Dulce 85, Vainilla 65, Café 45, Ámbar 40"),
+  P("F-353", "Mirada Rosa", "Mayar – Lattafa", "Mujer", "Árabe", "Floral Frutal", "diario seduccion",
+    "Lichi, frambuesa, manzana verde | Rosa, jazmín, peonía, flores blancas | Vainilla, almizcle",
+    "Frutal 100, Floral 80, Dulce 60, Almizclado 50, Vainilla 40"),
 ];
 
 // Fotos reales (opcional): descomenta y cambia la ruta cuando tengas la foto en la carpeta img/
