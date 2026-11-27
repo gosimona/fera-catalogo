@@ -450,6 +450,15 @@ const PERFUMES = [
   P("F-254", "Alegría", "Happy – Clinique", "Mujer", "Diseñador", "Cítrica Floral", "diario",
     "Naranja sanguina, bergamota, toronja | Flor de mandarina, lirio, orquídea | Almizcle, ámbar, maderas",
     "Cítrico 100, Fresco 75, Floral 60, Frutal 50, Almizclado 35"),
+  P("F-255", "Flor Urbana", "Flower – Kenzo", "Mujer", "Diseñador", "Floral Atalcada", "diario",
+    "Violeta, mandarina, grosella negra | Rosa búlgara, jazmín, opopónaco | Vainilla, almizcle blanco, incienso",
+    "Atalcado 100, Floral 85, Vainilla 60, Almizclado 55, Dulce 40"),
+  P("F-256", "Gabriela", "Gabrielle – Chanel", "Mujer", "Diseñador", "Floral Blanca", "diario eventos",
+    "Mandarina, toronja, grosella negra | Jazmín, tuberosa, flor de azahar, ylang-ylang | Almizcle, sándalo",
+    "Floral 100, Cítrico 70, Frutal 50, Almizclado 45, Amaderado 35"),
+  P("F-257", "Perla de Cristal", "Toy 2 Pearl – Moschino", "Mujer", "Diseñador", "Floral Cítrica", "diario",
+    "Sorbete de limón, orégano | Jazmín, fresia, vetiver | Ciprés, almizcle",
+    "Cítrico 100, Floral 75, Fresco 65, Almizclado 50, Amaderado 40"),
 
   // ===== ESTANTE 3 · ÁRABES HOMBRE · Nivel 1 =====
   P("F-310", "Medianoche", "9PM Night Out – Afnan", "Hombre", "Árabe", "Ámbar Amaderada", "seduccion eventos",
@@ -508,6 +517,13 @@ const PERFUMES = [
   P("F-327", "Hielo del Golfo", "Hawas Ice – Rasasi", "Hombre", "Árabe", "Acuática Frutal", "diario",
     "Manzana helada, bergamota, limón, anís estrellado | Flor de azahar, ciruela, cardamomo | Musgo, madera flotante, ámbar, almizcle",
     "Fresco 100, Frutal 85, Acuático 65, Especiado 45, Almizclado 40"),
+  // Estante 1 (Hombre) está lleno: estos dos de Diseñador van aquí.
+  P("F-328", "Bello", "Le Beau – Jean Paul Gaultier", "Hombre", "Diseñador", "Amaderada Aromática", "diario seduccion",
+    "Bergamota | Coco, madera de coco | Haba tonka, sándalo, ámbar",
+    "Coco 100, Dulce 75, Amaderado 65, Cítrico 50, Vainilla 40"),
+  P("F-329", "Gladiador Ónix", "Invictus Onyx – Paco Rabanne", "Hombre", "Diseñador", "Amaderada Acuática", "diario eventos",
+    "Toronja, notas marinas, mandarina | Laurel, jazmín | Guayaco, musgo de roble, pachulí, ámbar gris",
+    "Acuático 100, Cítrico 80, Amaderado 65, Aromático 50, Terroso 40"),
 
   // ===== ESTANTE 3 · UNISEX · Nivel 3 =====
   P("F-330", "Arte del Universo", "Art of Universe – Lattafa", "Unisex", "Árabe", "Frutal Tropical", "diario seduccion",
@@ -586,6 +602,19 @@ const PERFUMES = [
   P("F-353", "Mirada Rosa", "Mayar – Lattafa", "Mujer", "Árabe", "Floral Frutal", "diario seduccion",
     "Lichi, frambuesa, manzana verde | Rosa, jazmín, peonía, flores blancas | Vainilla, almizcle",
     "Frutal 100, Floral 80, Dulce 60, Almizclado 50, Vainilla 40"),
+  // El nivel Unisex (F-330 a F-339) está lleno: estos unisex van aquí.
+  P("F-354", "Tonka Imperial", "Arabians Tonka – Montale", "Unisex", "Diseñador", "Ámbar Amaderada", "seduccion eventos",
+    "Bergamota, azafrán | Rosa búlgara, oud | Haba tonka, ámbar, azúcar morena, almizcle blanco, musgo de roble",
+    "Oud 100, Dulce 80, Ámbar 70, Rosa 55, Especiado 45"),
+  P("F-355", "Joya Violeta", "Bade'e Al Oud Amethyst – Lattafa", "Unisex", "Árabe", "Floral Oud", "seduccion eventos",
+    "Pimienta rosa, bergamota | Rosa turca, rosa búlgara, jazmín | Oud, ámbar, vainilla",
+    "Rosa 100, Oud 80, Ámbar 60, Especiado 50, Vainilla 45"),
+  P("F-356", "Fruto del Sol", "Karpos – Ahli", "Unisex", "Árabe", "Frutal Amaderada", "diario",
+    "Mango, lima, jengibre, frutos rojos | Jazmín, cumarina, maderas | Almizcle, oud, ámbar",
+    "Tropical 100, Cítrico 80, Frutal 65, Amaderado 50, Almizclado 40"),
+  P("F-357", "Arrullo", "Arrurrú", "Unisex", "Diseñador", "Cítrica Floral", "diario",
+    "Mandarina, limón | Flores blancas suaves | Almizcle, notas atalcadas",
+    "Cítrico 100, Floral 70, Atalcado 65, Fresco 55, Almizclado 40"),
 ];
 
 // Fotos reales (opcional): descomenta y cambia la ruta cuando tengas la foto en la carpeta img/
