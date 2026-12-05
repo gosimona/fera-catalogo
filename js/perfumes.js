@@ -615,6 +615,32 @@ const PERFUMES = [
   P("F-357", "Arrullo", "Arrurrú", "Unisex", "Diseñador", "Cítrica Floral", "diario",
     "Mandarina, limón | Flores blancas suaves | Almizcle, notas atalcadas",
     "Cítrico 100, Floral 70, Atalcado 65, Fresco 55, Almizclado 40"),
+  P("F-358", "Ternura Mía", "Yara Moi – Lattafa", "Mujer", "Árabe", "Ámbar Floral", "diario seduccion",
+    "Jazmín, durazno | Caramelo, ámbar | Pachulí, sándalo, vainilla",
+    "Dulce 100, Frutal 75, Ámbar 65, Floral 55, Caramelo 45"),
+  P("F-359", "Nube de Fresa", "Marshmallow Blush – Paris Corner", "Unisex", "Árabe", "Frutal Gourmand", "diario seduccion",
+    "Fresa, frambuesa, limón | Ambroxán, flor de azahar, crema batida | Malvavisco, almizcle, vainilla",
+    "Frutal 100, Dulce 90, Vainilla 55, Almizclado 50, Floral 35"),
+
+  // ===== ESTANTE 4 · NUEVOS (Hombre, Unisex y Árabes) · Nivel 1 =====
+  P("F-410", "Caminante Estelar", "Starwalker – Montblanc", "Hombre", "Diseñador", "Amaderada Especiada", "diario",
+    "Bergamota, mandarina, bambú | Elemí, nuez moscada, jengibre | Sándalo, ámbar",
+    "Amaderado 100, Especiado 75, Cítrico 65, Verde 45, Ámbar 40"),
+  P("F-411", "Polo Azul", "L.12.12 Bleu – Lacoste", "Hombre", "Diseñador", "Aromática Fresca", "diario",
+    "Yuzu, jengibre | Lavandín, geranio | Cedro, vetiver",
+    "Cítrico 100, Aromático 80, Fresco 70, Lavanda 50, Amaderado 45"),
+  P("F-412", "Siete", "7 – Loewe", "Hombre", "Diseñador", "Amaderada Especiada", "diario eventos",
+    "Manzana roja, pimienta | Incienso, neroli | Cedro, vetiver, almizcle",
+    "Especiado 100, Amaderado 80, Ahumado 60, Frutal 45, Almizclado 40"),
+  P("F-413", "Nómada", "Ombre Nomade – Louis Vuitton", "Unisex", "Diseñador", "Oud Ámbar", "seduccion eventos",
+    "Frambuesa | Incienso, rosa | Oud, benjuí, sándalo",
+    "Oud 100, Ahumado 75, Frutal 60, Ámbar 55, Amaderado 45"),
+  P("F-414", "Brisa", "Breeze – Lattafa", "Hombre", "Árabe", "Amaderada Aromática", "diario",
+    "Bergamota, incienso, cardamomo | Jazmín, ciclamen | Cedro, almizcle, sándalo",
+    "Fresco 100, Amaderado 75, Especiado 55, Almizclado 50, Floral 40"),
+  P("F-415", "Dátil Rojo", "Khamrah Karaz – Lattafa", "Unisex", "Árabe", "Gourmand Frutal", "seduccion eventos",
+    "Cereza negra, frutos rojos, pimienta rosa | Praliné, rosa, dátiles | Vainilla, ámbar, almizcle, haba tonka",
+    "Frutal 100, Dulce 90, Vainilla 65, Especiado 45, Ámbar 40"),
 ];
 
 // Fotos reales (opcional): descomenta y cambia la ruta cuando tengas la foto en la carpeta img/
