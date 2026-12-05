@@ -459,6 +459,12 @@ const PERFUMES = [
   P("F-257", "Perla de Cristal", "Toy 2 Pearl – Moschino", "Mujer", "Diseñador", "Floral Cítrica", "diario",
     "Sorbete de limón, orégano | Jazmín, fresia, vetiver | Ciprés, almizcle",
     "Cítrico 100, Floral 75, Fresco 65, Almizclado 50, Amaderado 40"),
+  P("F-258", "Nube de Fresa", "Marshmallow Blush – Paris Corner", "Unisex", "Árabe", "Frutal Gourmand", "diario seduccion",
+    "Fresa, frambuesa, limón | Ambroxán, flor de azahar, crema batida | Malvavisco, almizcle, vainilla",
+    "Frutal 100, Dulce 90, Vainilla 55, Almizclado 50, Floral 35"),
+  P("F-259", "Romana", "Donna Born in Roma – Valentino", "Mujer", "Diseñador", "Floral Avainillada", "seduccion eventos",
+    "Grosella negra, pimienta rosa, bergamota | Jazmín sambac, jazmín | Vainilla bourbon, cachemira, guayaco",
+    "Vainilla 100, Floral 85, Dulce 70, Frutal 50, Amaderado 40"),
 
   // ===== ESTANTE 3 · ÁRABES HOMBRE · Nivel 1 =====
   P("F-310", "Medianoche", "9PM Night Out – Afnan", "Hombre", "Árabe", "Ámbar Amaderada", "seduccion eventos",
@@ -635,9 +641,6 @@ const PERFUMES = [
   P("F-413", "Nómada", "Ombre Nomade – Louis Vuitton", "Unisex", "Diseñador", "Oud Ámbar", "seduccion eventos",
     "Frambuesa | Incienso, rosa | Oud, benjuí, sándalo",
     "Oud 100, Ahumado 75, Frutal 60, Ámbar 55, Amaderado 45"),
-  P("F-414", "Nube de Fresa", "Marshmallow Blush – Paris Corner", "Unisex", "Árabe", "Frutal Gourmand", "diario seduccion",
-    "Fresa, frambuesa, limón | Ambroxán, flor de azahar, crema batida | Malvavisco, almizcle, vainilla",
-    "Frutal 100, Dulce 90, Vainilla 55, Almizclado 50, Floral 35"),
   P("F-415", "Dátil Rojo", "Khamrah Karaz – Lattafa", "Unisex", "Árabe", "Gourmand Frutal", "seduccion eventos",
     "Cereza negra, frutos rojos, pimienta rosa | Praliné, rosa, dátiles | Vainilla, ámbar, almizcle, haba tonka",
     "Frutal 100, Dulce 90, Vainilla 65, Especiado 45, Ámbar 40"),
